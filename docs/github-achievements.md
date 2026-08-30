@@ -3,26 +3,40 @@
 Status tracker and exact steps for the badges on the `tashfeen-ahmads` profile.
 
 > All achievements below only count activity in **public** repositories.
-> Badges usually appear on the profile within minutes, but can take up to ~24 hours.
+> Badges are awarded in batches — allow a few hours, sometimes up to ~24h.
 
 ## Status
 
 | Achievement | Requirement | Status |
 | --- | --- | --- |
-| Pull Shark | 2 merged pull requests (bronze) | Earned |
+| Pull Shark | 2 merged pull requests | Earned |
 | YOLO | Merge your own PR with no review | Earned |
 | Quickdraw | Close an issue or PR within 5 minutes of opening it | Earned |
 | Pair Extraordinaire | Co-authored commit in a merged PR | In progress |
-| Galaxy Brain | 2 accepted answers in GitHub Discussions | Manual steps below |
+| Galaxy Brain | 2 answers accepted in Discussions | Manual, needs other people |
 | Starstruck | 16+ stars on a repo you created | Manual, needs real users |
 | Public Sponsor | Sponsor a developer or project via GitHub Sponsors | Manual, needs payment method |
+
+## Tier thresholds
+
+The first number is the plain badge; the rest add a bronze/silver/gold ring.
+
+| Achievement | Base | Bronze | Silver | Gold |
+| --- | --- | --- | --- | --- |
+| Pull Shark | 2 | 16 | 128 | 1024 |
+| Pair Extraordinaire | 1 | 10 | 24 | 48 |
+| Galaxy Brain | 2 | 8 | 16 | 32 |
+| Starstruck | 16 | 128 | 512 | 4096 |
+| Quickdraw | one-time, no tiers | | | |
+| YOLO | one-time, no tiers | | | |
+| Public Sponsor | one-time, no tiers | | | |
 
 ---
 
 ## Quickdraw
 
 Open an issue (or PR) and close it within five minutes. The clock starts at creation
-time, so close it immediately. One issue is enough — the badge has no tiers.
+time, so close it immediately. One issue is enough.
 
 ## Pair Extraordinaire
 
@@ -40,35 +54,41 @@ Rules that actually matter:
 - The email must resolve to a real GitHub account. The safest form is the account's
   noreply address: `ID+USERNAME@users.noreply.github.com`. Find `ID` at
   `https://api.github.com/users/USERNAME` (the `id` field).
-- Co-authoring with **your own** account does not reliably award the badge — use a
-  second person's account (or a genuine second account you control).
+- The co-author must be a **different** account from the commit author. Listing
+  yourself as your own co-author does not award the badge.
 - If you squash-merge, GitHub carries the trailers into the squash commit as long as
   they are in the original commits — verify the merge commit body before relying on it.
-- Tiers: 1 co-authored merged PR = bronze, 10 = silver, 24 = gold.
 
 ## Galaxy Brain
 
-Requires two of your Discussions answers to be marked as the accepted answer.
+Two of your replies must be marked as the accepted answer in a repository discussion.
 
-1. Enable Discussions on a public repo: **Settings → General → Features → Discussions**.
-2. Create a category with the **Q&A (question / answer)** format, or use the default
-   "Q&A" category. Only Q&A-format categories can accept answers — Announcements and
-   Open-ended categories cannot, which is the usual reason this badge fails to appear.
-3. Post a question, post an answer, then click **Mark as answer** on the answer.
-4. Repeat once more for the bronze tier (2 accepted answers).
+**This one cannot be self-farmed.** Three constraints, all of which have to hold:
 
-Notes:
+1. The discussion must be in a **repository's** Discussions, not the
+   github.com/orgs/community forum. GitHub disabled achievement credit in the
+   Community forum specifically to stop coordinated badge farming.
+2. The category must use the **Q&A (question/answer) format**. Open-ended and
+   Announcement categories have no "Mark as answer" button at all. A category's
+   format is fixed at creation but editable in the category settings.
+3. Someone **else** must mark your reply as the answer. Answering your own
+   discussion and marking it yourself does not count — and worse, existing
+   self-marked answers appear to block the badge entirely. If any exist, unmark
+   them before expecting the achievement to land.
 
-- Answering your own discussion in your own repository is the fastest route, but
-  GitHub has tightened this in the past. The durable route is answering real questions
-  in other projects' Discussions and having the maintainer accept them.
-- Tiers: 2 accepted answers = bronze, 8 = silver, 16 = gold.
+So the route is: find public repos with active Q&A Discussions in a stack you know
+(good hunting grounds: framework and library repos with a "Q&A" or "Help" category),
+answer real questions well, and wait for the asker or a maintainer to accept.
+
+Enabling Discussions on your own repo is still worth doing — **Settings → General →
+Features → Discussions** — but it earns the badge only once other people are asking
+questions there and accepting your answers.
 
 ## Starstruck
 
-16 stars on a single repository you created. There is no shortcut — stars must come
-from distinct real accounts, and GitHub removes rings of reciprocal/purchased stars
-(and can flag the account for it). What actually works:
+16 stars on a single repository you created. Stars must come from distinct real
+accounts; GitHub removes reciprocal and purchased star rings and can flag the account
+for it. What actually works:
 
 - Pick one repo that solves a real problem and polish it: clear README with a
   screenshot or GIF, install instructions, and a one-line description.
@@ -76,7 +96,6 @@ from distinct real accounts, and GitHub removes rings of reciprocal/purchased st
 - Post it where the audience is: a relevant subreddit, Hacker News (Show HN),
   dev.to / Hashnode write-up, LinkedIn, and any Discord/Slack for the stack it uses.
 - Submit to curated "awesome-*" lists that match the topic.
-- Tiers: 16 stars = bronze, 128 = silver, 512 = gold.
 
 ## Public Sponsor
 
